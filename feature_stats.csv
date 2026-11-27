@@ -1,0 +1,10 @@
+feature,population,count,excluded_count,mean,std,min,q1,median,q3,max,iqr
+bmi_adjusted,total,77824.0,5224.0,27.95,5.51,14.36,24.03,27.22,31.04,57.48,7.01
+bmi_adjusted,positive,6920.0,561.0,31.35,5.95,15.85,27.09,30.69,34.99,57.48,7.9
+bmi_adjusted,negative,70904.0,4663.0,27.61,5.35,14.36,23.79,26.8,30.44,56.72,6.65
+active_transport_minutes_7d,total,82393.0,655.0,11.95,54.85,0.0,0.0,0.0,0.0,5040.0,0.0
+active_transport_minutes_7d,positive,7415.0,66.0,9.98,40.94,0.0,0.0,0.0,0.0,840.0,0.0
+active_transport_minutes_7d,negative,74978.0,589.0,12.14,56.03,0.0,0.0,0.0,0.0,5040.0,0.0
+vigorous_activity_minutes_7d,total,81456.0,1592.0,6.52,46.27,0.0,0.0,0.0,0.0,3300.0,0.0
+vigorous_activity_minutes_7d,positive,7308.0,173.0,3.1,21.01,0.0,0.0,0.0,0.0,660.0,0.0
+vigorous_activity_minutes_7d,negative,74148.0,1419.0,6.85,48.03,0.0,0.0,0.0,0.0,3300.0,0.0
