@@ -55,16 +55,23 @@ feature_names = {
     'PAA_020': 'active_transport_minutes_7d',
     'PAA_030': 'recreational_activity_7d',
     'PAA_035': 'recreational_activity_sweat',
-    'PAA_105': 'vigorous_activity_minutes_7d',
+    'PAA_105': 'vigorous_activity_minutes_7d', # this is the participants answer
     'FLU_010': 'last_flu_shot',
     'FLU_005': 'ever_had_flu_shot',
     'PHC_020': 'regular_healthcare_provider',
     'DHH_OWN': 'dwelling_ownership',
     'SDCDGCB': 'country_of_birth',
-    'FSCDVHFS': 'household_food_security'
+    'FSCDVHFS': 'household_food_security',
+    'DHH_SEX': 'sex',
+    'INCDVRCA': 'household_income_decile',
+    'DHHGMS': 'marital_status',
+    'PAADVMVA': 'vigorous_activity_minutes_7d_derived', # this attribute is derived from other questions
+    'SBE_005': 'screen_time_workday',     
+    'SBE_010': 'screen_time_non_workday'
+    
 }
 
 combined_df = combined_df[list(feature_names.keys())].rename(columns=feature_names)
 print(combined_df.shape)
 
-# combined_df.to_csv('working_datasets/filtered_dataset.csv.gz', index=False, compression='gzip')
+combined_df.to_csv('working_datasets/filtered_dataset.csv.gz', index=False, compression='gzip')
