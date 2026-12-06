@@ -66,7 +66,7 @@ feature_names = {
     'INCDVRCA': 'household_income_decile',
     'DHHGMS': 'marital_status',
     'PAADVMVA': 'vigorous_activity_minutes_7d_derived', # this attribute is derived from other questions
-    'SBE_005': 'screen_time_workday',     
+    # 'SBE_005': 'screen_time_workday',     
     'SBE_010': 'screen_time_non_workday'
     
 }
