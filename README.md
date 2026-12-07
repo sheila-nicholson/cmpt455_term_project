@@ -97,4 +97,4 @@ This script processes the original survey data and generates the datasets used i
 
 Once preprocessing is complete, proceed with the notebooks in the order specified in the Running the Project section.
 
-These steps are not required if as the filtered dataset with attributes of interest are already provided in the repository -> see `working_datasets/filtered_dataset.csv.gz` 
+These steps are not required as the filtered dataset with attributes of interest are already provided in the repository, see:`working_datasets/filtered_dataset.csv.gz` 

@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-df = pd.read_csv(r'data\CCHS-82M0021X-E-2017-2018-Annual_F1.csv')
+df = pd.read_csv(r'data/CCHS-82M0021X-E-2017-2018-Annual_F1.csv')
 
 print(f'Initial dataset: {len(df):,} observations')
 
