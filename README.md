@@ -18,7 +18,7 @@ The models use demographic, socioeconomic, behavioural and health-related charac
 Clone the project repository and navigate to the root directory:
 
 ```bash
-git clone https://github.com/sheila-nicholson/cmpt455_term_project.git
+git clone https://github.sfu.ca/sheilan/cmpt455_term_project.git
 cd cmpt455_term_project
 ```
 
