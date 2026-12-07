@@ -50,24 +50,18 @@ ipython clustering_and_outlier_detection.ipynb
 
 This notebook applies K-Means clustering and Isolation Forest to investigate patterns and unusual observations within the dataset. UMAP and PCA are used to visualize the results.
 
+Previously computed UMAP embedding and Silhoutte Scores can be used to avoid repeating the computationally expensive processes. If you wish to recompute these, simply set `REGENERATE_UMAP = True` or 
+`REGENERATE_SILHOUTTE = True` these variables are found at the start of the notebook.
+
 #### 3. Classification, feature selection and hyperparameter tuning
 
 ```bash
 ipython classification.ipynb
 ```
 
-This notebook trains and evaluates the Logistic Regression, Random Forest and Histogram Gradient Boosting models. Backward elimination is used for feature selection, and 5-fold stratified cross-validation is used during feature selection and hyperparameter tuning.
+This notebook trains and evaluates the Logistic Regression, Random Forest and Histogram Gradient Boosting models. Backward elimination is used for feature selection and 5-fold stratified cross-validation is used during feature selection and hyperparameter tuning.
 
-The primary performance metrics are:
-
-- Balanced accuracy
-- Precision
-- Recall
-- F1 score
-- Average precision
-- ROC AUC
-
-Previously selected features and hyperparameters can be used to avoid repeating the computationally expensive feature selection and hyperparameter tuning processes.
+Previously selected features and hyperparameters can be re-used to avoid repeating the computationally expensive feature selection and hyperparameter tuning processes. Simply set `RUN_BACKWARD_ELIMINATION = True` or `RUN_HYPERPARAMETER_TUNING = True` these variables are found at the start of the notebook.
 
 ## Reproducing the Project from Raw Data (Optional)
 
